@@ -1,0 +1,1 @@
+The simplest function is to standardize NRPS sequence by motif.
