@@ -16,7 +16,9 @@ Epimerization (E) domain has 7 domains: E1-E7.
 
 # C domain subtype
 One of the most important features is that NRPS-motif-Finder supports the full subtype classification of C domain.
-![C_all_tree7](https://github.com/RuolinHe/NRPS-motif-Finder-matlab-version/assets/76482251/dfc1f54c-b746-4dc1-b9ae-ddf7e0f1b7ec)
+
+<img src="https://github.com/RuolinHe/NRPS-motif-Finder-matlab-version/assets/76482251/dfc1f54c-b746-4dc1-b9ae-ddf7e0f1b7ec" alt="C_all_tree7" width="839.7" height="750">
+
 **Maximum-likelihood phylogenetic tree of the condensation domain superfamily.**
 
 Subtype classification and sequences are described in the main text and the Method. Different subtypes are indicated by colors, with subtypes exclusive to fungi marked by underlines, and subtypes found predominantly in bacteria marked by asterisks. This tree is rooted, taking papA and WES as outgroups(black shading). L-clade and D-clade are indicated by blue and red shading, respectively.
@@ -48,3 +50,15 @@ Subtype classification and sequences are described in the main text and the Meth
 
 
 **Note:** In the NRPS-motif-Finder result, E domain is not considered to be a kind of C domain subtype. And E domain has 7 motifs while C domain has 10 motifs.
+
+
+# Source code of NRPS-motif-Finder
+There are two version of NRPS-motif-Finder applied in Matlab and Python.
+
+We recommend Matlab version because it will be update frequently for solving bug. And Python version is stable version used in our [online platform](https://www.bdainformatics.org/page?type=NRPSMotifFinder).
+
+## NRPS-motif-Finder-matlab-version
+[Matlab code](https://github.com/RuolinHe/NRPS-motif-Finder/tree/main/script/NRPS-motif-Finder-matlab-version) of NRPS motif Finder.
+
+## NRPS-motif-Finder-Python-version
+[Python code](https://github.com/RuolinHe/NRPS-motif-Finder/tree/main/script/NRPS-motif-Finder-Python-version) of NRPS motif Finder.
