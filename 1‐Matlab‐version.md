@@ -1,20 +1,21 @@
 # Core function
+```
 result = Find_NRPS_motif_module_pfam_HRL(seq,Pfam_database_path,reference_motif_path,new_motif,loop_S_code_judge,length_threshold,length_threshold_TE)
-
+```
 # Input:
 `seq` is the reuslt of matlab function `fastaread`. It's a `struct` with two fields: `Sequence` and `Header`.
 
-`Pfam_database_path` is path of Pfam database constructed by hmmpress. You has contructed in here.
+`Pfam_database_path` is path of Pfam database constructed by hmmpress. You has contructed in [here](https://github.com/RuolinHe/NRPS-motif-Finder/wiki/0%E2%80%90Requirement#pfam). (User can set default value of Pfam_database_path in the function.)
 
-`reference_motif_path` is the path of reference motif file folder. 
+`reference_motif_path` is the path of reference motif file folder. You can download in [here](https://github.com/RuolinHe/NRPS-motif-Finder/wiki/0%E2%80%90Requirement#matlabversion). (User can set default value of reference_motif_path in the function.)
 
-`new_motif`: If you want to get all new motifs, you can set `new_motif` as `{'Aalpha','G','Talpha'}`. If you don't want to get any new motifs, you can set `new_motif` as `{}`. Or partial new motif.
+`new_motif`: If you want to get all new motifs, you can set `new_motif` as `{'Aalpha','G','Talpha'}`. If you don't want to get any new motifs, you can set `new_motif` as `{}`. Or partial new motif. (default:{}).
 
-`loop_S_code_judge`: If `loop_S_code_judge`=1, function will calculate loop length, loop group and return loop sequence and S codes. You can set `loop_S_code_judge`=0 to skip calculation.
+`loop_S_code_judge`: If `loop_S_code_judge`=1, function will calculate loop length, loop group and return loop sequence and S codes. You can set `loop_S_code_judge`=0 to skip calculation.(default:0)
 
-`length_threshold`: used in hmmer scan for C/A/T domain. Value is in the range of 0~1. (default=0.6) User can reduce the threshold, if miss some known domains.
+`length_threshold`: used in hmmer scan for C/A/T domain. Value is in the range of 0~1. (default:0.6) User can reduce the threshold, if miss some known domains.
 
-`length_threshold_TE`: used in hmmer scan for TE domain. Value is in the range of 0~1. (default=0.5) User can reduce the threshold, if miss some known domains.
+`length_threshold_TE`: used in hmmer scan for TE domain. Value is in the range of 0~1. (default:0.5) User can reduce the threshold, if miss some known domains.
 
 # Output
 `result` is a struct with following fields:
@@ -54,3 +55,5 @@ This function only works for C/A/T/E/Te domain. And other domains will be interm
 
 ## Result
 `-`/`*`/`X` in the sequence will be removed, and the index in index_mat will be influenced (shorter than the original) if domain is incomplete, but the length is more than 0.6* full length, we would put NaN in index_mat and '' in seq_list. If index is out of range, we would put '1' in index_mat.
+
+# 
