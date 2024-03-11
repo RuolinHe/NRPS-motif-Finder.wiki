@@ -44,9 +44,9 @@ Also see `Output' in [example.mlx](https://github.com/RuolinHe/NRPS-motif-Finder
 
 `loop_seq`: sequence of 5 loops.
 
-'S_code': Stachelhaus code proposed by Torsten Stachelhaus in [1999](https://doi.org/10.1016/S1074-5521(99)80082-9).
+`S_code`: Stachelhaus code proposed by Torsten Stachelhaus in [1999](https://doi.org/10.1016/S1074-5521(99)80082-9).
 
-'loop_group': There are 5 loop groups. Each row is one A domain.
+`loop_group`: There are 5 loop groups. Each row is one A domain.
 
 Loop length and loop group are proposed in [our paper](https://doi.org/10.1371/journal.pcbi.1011100). And we found loop group is related with A domain substrate specificity.
 
