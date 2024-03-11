@@ -1,0 +1,1 @@
+[Python code](https://github.com/RuolinHe/NRPS-motif-Finder/tree/main/script/NRPS-motif-Finder-Python-version) of NRPS motif Finder.
