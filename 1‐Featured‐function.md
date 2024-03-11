@@ -48,19 +48,19 @@ Loop length and loop group are proposed in [our paper](https://doi.org/10.1371/j
 
 **The specificity-conferring code of the A domain is correlated with loop length and phylogeny**
 
-A. SCA of 2,636 A domain sequences, together with their substrate specificities attached to the last column of the multiple sequence alignment. Six sectors with a high contribution from the substrate column (>0.05, the size of points on the left scales the substrate’s contribution to the sector, see Method for details) are sorted by their eigenvalues. The size of points scales its contribution to the sector. Orange bars mark the A domain motifs from A1 to A8. The start and end of the five loop regions are marked by black and green dotted lines, respectively. S4 and S6 are the 4th and 6th of the specificity-conferring codes. G is the G-motif.
+**A.** SCA of 2,636 A domain sequences, together with their substrate specificities attached to the last column of the multiple sequence alignment. Six sectors with a high contribution from the substrate column (>0.05, the size of points on the left scales the substrate’s contribution to the sector, see Method for details) are sorted by their eigenvalues. The size of points scales its contribution to the sector. Orange bars mark the A domain motifs from A1 to A8. The start and end of the five loop regions are marked by black and green dotted lines, respectively. S4 and S6 are the 4th and 6th of the specificity-conferring codes. G is the G-motif.
 
-B. Distance matrix of A domain. Upper right on the heatmap is the Euclidean distance of the loop length as a 5-element vector. Lower left on the heatmap is the sequence distance of the A domain. The matrix is sorted by the substrate specificity followed by the loop length group. Substrates, groups of loop length, and phylum of these A domains, are shown by colors in sidebars.
+**B.** Distance matrix of A domain. Upper right on the heatmap is the Euclidean distance of the loop length as a 5-element vector. Lower left on the heatmap is the sequence distance of the A domain. The matrix is sorted by the substrate specificity followed by the loop length group. Substrates, groups of loop length, and phylum of these A domains, are shown by colors in sidebars.
 
-C. Example showing that A domains conferring identical substrate exhibit distinct specificity-conferring codes, when they are categorized into different loop-length-groups. Phylum composition in each group is shown in the pie chart.
+**C.** Example showing that A domains conferring identical substrate exhibit distinct specificity-conferring codes, when they are categorized into different loop-length-groups. Phylum composition in each group is shown in the pie chart.
 
 <img src="https://github.com/RuolinHe/NRPS-motif-Finder/assets/76482251/930505d8-287f-4d95-a8a1-1a70c789e716" alt="S32_Fig" width="800" height="580.47">
 
 **Clustering and groups of five loops**
 
-A. Hierarchical clustering of the A domains based on the Euclidean distances of their lengths in five loops. A domains were categorized into five groups based on their loop-length vectors. For visual clearness, in calculation, the Euclidean distances which are more than 12 are set as 12 before normalizing.
+**A.** Hierarchical clustering of the A domains based on the Euclidean distances of their lengths in five loops. A domains were categorized into five groups based on their loop-length vectors. For visual clearness, in calculation, the Euclidean distances which are more than 12 are set as 12 before normalizing.
 
-B. Loop length profiles of five groups shown in A. More details in Method.
+**B.** Loop length profiles of five groups shown in A. More details in Method.
 
 <img src="https://github.com/RuolinHe/NRPS-motif-Finder/assets/76482251/0d718260-27ce-467a-93cc-7f72f9dd5014" alt="S34_Fig" width="912.8" height="800">
 
