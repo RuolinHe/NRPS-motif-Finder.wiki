@@ -17,4 +17,5 @@ hmmpress Pfam-A.hmm
 Pfam database folder should include these files: Pfam-A.hmm, Pfam-A.hmm.h3f, Pfam-A.hmm.h3i, Pfam-A.hmm.h3m,Pfam-A.hmm.h3p.
 
 # motif information
+## Matlab‐version
 You can find in [NRPS-motif-Finder-matlab-version/reference_motif](https://github.com/RuolinHe/NRPS-motif-Finder/tree/main/script/NRPS-motif-Finder-matlab-version/reference_motif).
