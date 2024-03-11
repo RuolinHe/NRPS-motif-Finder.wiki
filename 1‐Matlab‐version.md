@@ -1,25 +1,3 @@
-# Requirement
-## hmmer3
-For windows, you can install hmmer fellow this [tutorial](https://www.youtube.com/watch?v=MBtbgZ7OmNM).
-
-For other system, you can install hmmer fellow the [documentation ](http://hmmer.org/documentation.html)in HMMER.
-
-## Clustal Omega
-Fellowing this [install tutorial](http://www.clustal.org/omega/INSTALL).
-
-## Pfam
-Pfam-A models can be downloaded in [InterPro](https://www.ebi.ac.uk/interpro/download/pfam/).
-```
-cd your/Pfam/database/path 
-wget ftp://ftp.ebi.ac.uk/pub/databases/Pfam/releases/Pfam31.0/Pfam-A.hmm.gz
-gunzip Pfam-A.hmm.gz
-hmmpress Pfam-A.hmm
-```
-Pfam database folder should include these files: Pfam-A.hmm, Pfam-A.hmm.h3f, Pfam-A.hmm.h3i, Pfam-A.hmm.h3m,Pfam-A.hmm.h3p.
-
-## motif information
-You can find in [NRPS-motif-Finder-matlab-version/reference_motif](https://github.com/RuolinHe/NRPS-motif-Finder/tree/main/script/NRPS-motif-Finder-matlab-version/reference_motif).
-
 # Core function
 result = Find_NRPS_motif_module_pfam_HRL(seq,Pfam_database_path,reference_motif_path,new_motif,loop_S_code_judge,length_threshold,length_threshold_TE)
 
@@ -38,7 +16,7 @@ result = Find_NRPS_motif_module_pfam_HRL(seq,Pfam_database_path,reference_motif_
 
 `length_threshold_TE`: used in hmmer scan for TE domain. Value is in the range of 0~1. (default=0.5) User can reduce the threshold, if miss some known domains.
 
-# output
+# Output
 `result` is a struct with following fields:
 
 `Header`:the Header in the input `seq`.
