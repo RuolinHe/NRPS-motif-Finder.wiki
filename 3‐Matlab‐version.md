@@ -38,7 +38,7 @@ Also see `Output' in [example.mlx](https://github.com/RuolinHe/NRPS-motif-Finder
 
 `Raw_C_score_list`: HMM profile alignment score for each C subtype.
 
-`C_subtype_str`: string of C subtype in `C_subtype_list`.
+`C_subtype_str`: string of C subtype in `C_subtype_list`. Details for C domain subtype see [here](https://github.com/RuolinHe/NRPS-motif-Finder/wiki/1%E2%80%90Featured%E2%80%90function#the-details-of-c-domain-subtypes).
 
 `loop_length`: length of 5 loops:[A3-A4),[A4,S4),[S4,S6),[S6,A5),[A5,G). `[` means inclusion, `)` mean exclusion. `[A3-A4)` means the length includes A3 but not A4.
 
