@@ -8,4 +8,4 @@ Dong, Wang, et al. "[Identification and Characterization of Peptaibols as the Ca
 
 Fan, Jie, et al. "[Biosynthetic diversification of peptaibol mediates fungus-mycohost interactions.](https://www.biorxiv.org/content/10.1101/2022.06.05.494846.abstract)" bioRxiv (2022): 2022-06.
 
-4. User also can use loop information in the A domain to aid A domain substrate prediction.
+4. User also can use loop information and [specificity-conferring codes](https://doi.org/10.1016/S1074-5521(99)80082-9) in the A domain to aid A domain substrate prediction.
