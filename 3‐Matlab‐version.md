@@ -9,7 +9,7 @@ result = Find_NRPS_motif_module_pfam_HRL(seq,Pfam_database_path,reference_motif_
 
 `reference_motif_path` is the path of reference motif file folder. You can download in [here](https://github.com/RuolinHe/NRPS-motif-Finder/wiki/0%E2%80%90Requirement#matlabversion). (User can set default value of reference_motif_path in the function.)
 
-`new_motif`: If you want to get all new motifs, you can set `new_motif` as `{'Aalpha','G','Talpha'}`. If you don't want to get any new motifs, you can set `new_motif` as `{}`. Or partial new motif. (default:`{}`).
+`new_motif`: If you want to get all new motifs, you can set `new_motif` as `{'Aalpha','G','Talpha'}`. If you don't want to get any new motifs, you can set `new_motif` as `{}`. Or partial new motif. (default:`{}`). New motifs were proposed in [our paper](https://doi.org/10.1371/journal.pcbi.1011100). 'Aalpha' and 'G' motifs are in the A domain. 'Talpha' motif is in the T domain.
 
 `loop_S_code_judge`: If `loop_S_code_judge`=1, function will calculate loop length, loop group and return loop sequence and S codes. You can set `loop_S_code_judge`=0 to skip calculation.(default:`0`)
 
