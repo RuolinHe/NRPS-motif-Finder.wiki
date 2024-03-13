@@ -68,3 +68,4 @@ Loop length and loop group are proposed in [our paper](https://doi.org/10.1371/j
 
 9 of 10 the specificity-conferring code are displayed. The last one is conserved lysine (K) in the A10 motif. It wasn’t shown because our A domain sequences only cover A1-A8. Sequence logo will not be plotted, if the number of sequences is less than 3. Substrate abbreviation: A=alanine.
 
+#New motifs
