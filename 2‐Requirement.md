@@ -3,8 +3,11 @@ For windows, you can install hmmer fellow this [tutorial](https://www.youtube.co
 
 For other system, you can install hmmer fellow the [documentation ](http://hmmer.org/documentation.html)in HMMER.
 
+Type `hmmscan -h` in cmd command to check install.
 # Clustal Omega
 Fellowing this [install tutorial](http://www.clustal.org/omega/INSTALL).
+
+Type `clustalo -h` in cmd command to check install.
 
 # Pfam
 Pfam-A models can be downloaded in [InterPro](https://www.ebi.ac.uk/interpro/download/pfam/).
