@@ -1,6 +1,8 @@
 # hmmer3
 For windows, you can install hmmer fellow this [tutorial](https://www.youtube.com/watch?v=MBtbgZ7OmNM).
 
+Possible bug: Can't find cygwin1.dll. [Solution](https://blog.csdn.net/weixin_44457768/article/details/106578202).
+
 For other system, you can install hmmer fellow the [documentation ](http://hmmer.org/documentation.html)in HMMER.
 
 Type `hmmscan -h` in cmd command to check install.
