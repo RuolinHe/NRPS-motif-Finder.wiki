@@ -19,6 +19,8 @@ python Find_motif_HRL.py -i test.fasta -o test -p tmp -G 1 -A 1 -T 0 -length_thr
 
 -i: input sequence in the fasta format
 
+**Waring: The headers of input fasta file must be different!!!**
+
 -o: output of result in the json format
 
 -p: the temporary MSA file name
