@@ -15,7 +15,7 @@ Type `clustalo -h` in cmd command to check install.
 Pfam-A models can be downloaded in [InterPro](https://www.ebi.ac.uk/interpro/download/pfam/).
 ```
 cd your/Pfam/database/path 
-wget ftp://ftp.ebi.ac.uk/pub/databases/Pfam/releases/Pfam31.0/Pfam-A.hmm.gz
+wget ftp://ftp.ebi.ac.uk/pub/databases/Pfam/releases/Pfam37.0/Pfam-A.hmm.gz
 gunzip Pfam-A.hmm.gz
 hmmpress Pfam-A.hmm
 ```
