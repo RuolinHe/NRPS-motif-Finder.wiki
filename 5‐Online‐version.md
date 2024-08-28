@@ -2,6 +2,8 @@ Online platform can be visited in [NRPS motif Finder](https://www.bdainformatics
 
 User need register an account (It's very simple and no restriction). The history of results can be visited in the account.
 
+**Waring: The headers of input fasta file must be different!!!**
+
 # Usage
 ![Fig7](https://github.com/RuolinHe/NRPS-motif-Finder/assets/76482251/f7339b3b-f76e-40ed-b229-33ad76e22518)
 **Demonstration on the result panel of the NRPS Motif Finder**
