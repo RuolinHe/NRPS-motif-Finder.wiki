@@ -5,6 +5,8 @@ result = Find_NRPS_motif_module_pfam_HRL(seq,Pfam_database_path,reference_motif_
 # Input:
 `seq` is the reuslt of matlab function `fastaread`. It's a `struct` with two fields: `Sequence` and `Header`.
 
+**Waring: The headers of input fasta file must be different!!!**
+
 `Pfam_database_path` is path of Pfam database constructed by hmmpress. You has contructed in [here](https://github.com/RuolinHe/NRPS-motif-Finder/wiki/0%E2%80%90Requirement#pfam). (User can set default value of Pfam_database_path in the function.)
 
 `reference_motif_path` is the path of reference motif file folder. You can download in [here](https://github.com/RuolinHe/NRPS-motif-Finder/wiki/0%E2%80%90Requirement#matlabversion). (User can set default value of reference_motif_path in the function.)
