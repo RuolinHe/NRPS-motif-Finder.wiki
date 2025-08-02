@@ -13,8 +13,8 @@ You can install biopython with [document](https://biopython.org/wiki/Download).
 # see help
 python NRPS_motif_Finder.py -h
 
-#python Find_motif_HRL.py -i <inputfile> -o <outputfile> -p <processid> -G <1 or 0> -A <1 or 0> -T <1 or 0> -length_threshold <length_threshold 0.6> -length_threshold_TE <length_threshold_TE 0.5>
-python Find_motif_HRL.py -i test.fasta -o test -p tmp -G 1 -A 1 -T 0 -length_threshold 0.6 length_threshold_TE 0.5
+#python NRPS_motif_Finder.py -i <inputfile> -o <outputfile> -p <processid> -G <1 or 0> -A <1 or 0> -T <1 or 0> -length_threshold <length_threshold 0.6> -length_threshold_TE <length_threshold_TE 0.5>
+python NRPS_motif_Finder.py -i test.fasta -o test -p tmp -G 1 -A 1 -T 0 -length_threshold 0.6 length_threshold_TE 0.5
 ```
 
 -i: input sequence in the fasta format
